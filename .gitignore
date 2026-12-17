@@ -11,6 +11,7 @@
 /plugins/*
 !/plugins/joyful-peptides-core/
 !/plugins/joyful-members-only/
+!/plugins/joyful-first-order-bar/
 
 !/.gitignore
 
